@@ -19,10 +19,15 @@ Utilizamos SQLite para almacenar y gestionar los datos de la aplicación, defini
 * Carlos Andres Diaz Guerra [carlosandres.diazguerra@gmail.com](mailto:carlosandres.diazguerra@gmail.com)
 
 
-## Mas informacion:
-## Entregables:
-- [Funcionalidades](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-1)
-- [Entregable 2](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-2)
-- [Entregable 3](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-3)
-- [Entregable 4](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-4)
+## Informacion relevante:
+- [Funcionalidades](https://github.com/AlbertoD10-10/Web_Tran/wiki/Funcionalidades)
+- [Manual de Usuario](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-2)
+- [Soporte Tecnico](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-3)
+- [FAQ (Preguntas Frecuentes): ](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-4)
+- [Contacto ](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-4)
+- [Politicas de Soporte](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-4)
+- [Políticas de Privacidad ](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-4)
+- [Recursos Adicionales ](https://github.com/DavidRuizE/CAOZ/wiki/Entregable-4)
+
+
 
