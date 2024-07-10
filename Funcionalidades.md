@@ -2,7 +2,7 @@
 En la siguiente vista se podra evidenciar  las diferentes funcionalidades y capacidades encontradas en la aplicacion , esto con la intencion de conocer y hacer uso de ellas dependiendo su necesidad.
 
 
-1. **Combustibles**
+## 1. **Combustibles**
    - **Listado de equipos**: Visualización completa de todos los equipos registrados en el sistema.
    - **Tanqueo**: Gestión y registro de todas las actividades de tanqueo de combustibles.
    - **Reportes CB**: Generación de informes detallados sobre el consumo y la gestión de combustibles.
@@ -11,7 +11,7 @@ En la siguiente vista se podra evidenciar  las diferentes funcionalidades y capa
      - **Tanqueo Totales**: Visualización y gestión de los registros de tanqueo totales.
      - **Utilidades**: Herramientas adicionales para la optimización del manejo de combustibles.
 
-2. **Operación**
+## 2. **Operación**
    - **Registros KM**: Mantenimiento de un registro preciso de los kilómetros recorridos por cada vehículo.
    - **Ver registros KM**: Acceso y revisión de los registros históricos de kilómetros.
    - **Info Equipo**: Consulta detallada de la información técnica y operativa de cada equipo.
@@ -20,17 +20,17 @@ En la siguiente vista se podra evidenciar  las diferentes funcionalidades y capa
    - **Subir INFO Ralenti**: Carga y gestión de datos relacionados con el ralentí de los equipos.
    - **Información Ralenti**: Acceso a informes y datos sobre el ralentí de los vehículos.
 
-3. **Configuración**
+## 3. **Configuración**
    - **Consecutivos Documentos**: Gestión de los números consecutivos asignados a los documentos generados.
    - **Modificar mis datos**: Permite a los usuarios actualizar su información personal y de contacto.
 
-4. **Seguridad**
+## 4. **Seguridad**
    - **Administrar Usuarios**: Creación, edición y eliminación de usuarios dentro del sistema.
    - **Administrar Accesos**: Control de permisos y accesos específicos para cada usuario.
    - **Cambio de clave**: Funcionalidad para que los usuarios cambien sus contraseñas de manera segura.
    - **Salir**: Opciones de cierre de sesión para proteger la información y la integridad del sistema.
 
-5. **Mantenimiento**
+## 5. **Mantenimiento**
    - **Checklist**: Creación y gestión de listas de verificación para el mantenimiento preventivo y correctivo.
    - **Ver tabla DIARIA**: Revisión de las tablas diarias de mantenimiento y actividades realizadas.
    - **TECNICOS - Solicitudes Asignadas**: Gestión de las solicitudes de mantenimiento asignadas a los técnicos.
@@ -40,7 +40,7 @@ En la siguiente vista se podra evidenciar  las diferentes funcionalidades y capa
    - **IMPLEMENTACIÓN SYSBUS**: Implementación y gestión del sistema SYSBUS para optimizar las operaciones.
    - **LISTADO de Planes**: Consulta y administración de los diferentes planes de mantenimiento establecidos.
 
-6. **Lispax**
+## 6. **Lispax**
    - **Estado de TABLETS**: Monitoreo en tiempo real del estado de las tablets utilizadas en la operación.
    - **Novedades de TABLETS**: Registro y gestión de novedades y eventos relacionados con las tablets.
    - **TABLETS Encendidas**: Monitoreo de las tablets que se encuentran encendidas y en uso.
