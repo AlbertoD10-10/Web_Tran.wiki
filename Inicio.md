@@ -1,7 +1,7 @@
 # <div align="center">Bienvenido a la Wiki de Web_Tran</div>
 
 <div align="center">
-  <img src="https://github.com/AlbertoD10-10/Web_Tran/assets/71421474/d889263d-92d9-45b3-9b06-27576d874970" alt="Descripción de la imagen">
+  <img src="https://github.com/AlbertoD10-10/Web_Tran/assets/71421474/d889263d-92d9-45b3-9b06-27576d874970" alt="Web_Tran">
 </div>
 
 
