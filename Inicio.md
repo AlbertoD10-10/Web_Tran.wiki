@@ -16,13 +16,15 @@ Empleamos HTML para definir la estructura de las páginas web y CSS para estiliz
 * Base de Datos (SQLite):
 Utilizamos SQLite para almacenar y gestionar los datos de la aplicación, definiendo su estructura con modelos de Django.
 
-## Integrantes:
-* Alberto Andres Diaz Mejia [albertoandres.diazmejia@gmail.com](mailto:albertoandres.diazmejia@gmail.com)
-Roll: Soporte Tecnico , Desarrollador
+## Integrantes
 
-* Carlos Andres Diaz Guerra [carlosandres.diazguerra@gmail.com](mailto:carlosandres.diazguerra@gmail.com)
-Roll: Soporte Tecnico , Desarrollador
+* **Alberto Andres Diaz Mejia**  
+  **Rol:** Soporte Técnico, Desarrollador  
+  **Contacto:** [albertoandres.diazmejia@gmail.com](mailto:albertoandres.diazmejia@gmail.com)
 
+* **Carlos Andres Diaz Guerra**  
+  **Rol:** Creador de la Aplicación, Desarrollador  
+  **Contacto:** [carlosandres.diazguerra@gmail.com](mailto:carlosandres.diazguerra@gmail.com)
 
 ## Informacion relevante:
 - [Funcionalidades](https://github.com/AlbertoD10-10/Web_Tran/wiki/Funcionalidades)
