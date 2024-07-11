@@ -40,11 +40,4 @@ En la siguiente vista se podra evidenciar  las diferentes funcionalidades y capa
    - **IMPLEMENTACIÓN SYSBUS**: Implementación y gestión del sistema SYSBUS para optimizar las operaciones.
    - **LISTADO de Planes**: Consulta y administración de los diferentes planes de mantenimiento establecidos.
 
-## 6. **Lispax**
-   - **Estado de TABLETS**: Monitoreo en tiempo real del estado de las tablets utilizadas en la operación.
-   - **Novedades de TABLETS**: Registro y gestión de novedades y eventos relacionados con las tablets.
-   - **TABLETS Encendidas**: Monitoreo de las tablets que se encuentran encendidas y en uso.
-   - **TABLETS Instaladas**: Registro de las tablets instaladas en los equipos.
-   - **VIAJES**: Gestión y supervisión de los viajes realizados por los vehículos.
-   - **REPORTE LISPAX**: Generación de informes detallados del sistema Lispax para análisis y optimización.
 
