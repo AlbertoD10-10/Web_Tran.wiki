@@ -34,19 +34,16 @@ Para garantizar un soporte eficiente, te solicitamos seguir los siguientes pasos
 
 #### 5. Seguridad y Privacidad
 
-En **Dime_Store**, la seguridad y privacidad de nuestros clientes es nuestra máxima prioridad. Todas las conexiones realizadas a través de WebMante son seguras y cifradas para proteger tu información. Además, todas las acciones realizadas por nuestros técnicos son supervisadas y documentadas para garantizar la transparencia y confianza en nuestro servicio.
+En **WebMante**, la seguridad y privacidad de nuestros clientes es nuestra máxima prioridad. Todas las conexiones realizadas a través de WebMante son seguras y cifradas para proteger tu información. Además, todas las acciones realizadas por nuestros técnicos son supervisadas y documentadas para garantizar la transparencia y confianza en nuestro servicio.
 
-#### 7. Términos y Condiciones
+#### 6. Términos y Condiciones
 
 Al utilizar nuestro servicio de soporte técnico, aceptas los siguientes términos y condiciones:
-- El soporte técnico se proporciona exclusivamente para productos comprados en **Dime_Store**.
+- El soporte técnico se proporciona exclusivamente para productos/Servicios comprados en **WebMante**.
 - El uso de herramientas de acceso remoto, como WebMante, implica el consentimiento para que nuestros técnicos accedan y controlen tu sistema temporalmente.
-- **Dime_Store** no se hace responsable de problemas técnicos causados por software o hardware de terceros.
+- **WebMante** no se hace responsable de problemas técnicos causados por software o hardware de terceros.
 
-#### 8. Contacto Adicional
+#### 7. Contacto Adicional
 
-Si tienes alguna duda o necesitas asistencia adicional, no dudes en contactarnos a través de nuestros canales oficiales. Estamos aquí para ayudarte y garantizar que tu experiencia con **Dime_Store** sea la mejor posible.
+Si tienes alguna duda o necesitas asistencia adicional, no dudes en contactarnos a través de nuestros canales oficiales. Estamos aquí para ayudarte y garantizar que tu experiencia con **WebMante** sea la mejor posible.
 
----
-
-Esta versión detallada incluye todas las políticas y procedimientos necesarios para asegurar un soporte técnico efectivo y seguro. ¿Hay algo más que te gustaría agregar o ajustar?
